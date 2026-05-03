@@ -1,0 +1,63 @@
+body {
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+
+.card {
+    margin-top: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-header {
+    background: transparent;
+    color: #fff;
+    font-weight: bold;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.navbar {
+    background: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px);
+}
+
+
+#inputBox {
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    width: 300px;
+    outline: none;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+    background: #ff7eb3;
+    color: white;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+button:hover {
+    background: #ff4f81;
+}
+
+.row {
+    justify-content: center;
+}
+
+h1, h2, p {
+    color: white;
+}
